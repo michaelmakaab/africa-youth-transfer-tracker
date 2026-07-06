@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 2, 2026",
-    "sweepNumber": 63,
+    "lastSweep": "Jul 6, 2026",
+    "sweepNumber": 64,
     "playerCount": 5
   },
   "players": [
@@ -526,6 +526,16 @@
       "confusionRisk": null,
       "news": [
         {
+          "date": "Jul 3, 2026",
+          "headline": "Ousmane Diao linked with summer move to Turkish giants Galatasaray",
+          "source": "Transfer Market",
+          "sourceUrl": null,
+          "type": "transfer_link",
+          "league": "Danish Superliga",
+          "tier": 2,
+          "recent": true
+        },
+        {
           "date": "May 22, 2026",
           "headline": "Senegal international Diao excluded from 2026 World Cup squad despite AFCON call-up",
           "source": "Senegal Football Federation",
@@ -939,7 +949,7 @@
       "currentClub": "Bayer Leverkusen",
       "league": "Ligue 1 (loan)",
       "leagueFlag": "🇫🇷",
-      "careerStatus": "loan",
+      "careerStatus": "regular_starter",
       "contract": "Until Jun 2030 (Leverkusen)",
       "releaseClause": null,
       "marketValue": "€4.7M",
@@ -949,6 +959,16 @@
       ],
       "confusionRisk": "Abdoulaye Faye (b.1978, retired Senegalese CB — different player)",
       "news": [
+        {
+          "date": "Jul 3, 2026",
+          "headline": "Abdoulaye Faye loan at FC Lorient expires; returned to Bayer Leverkusen",
+          "source": "Transfermarkt",
+          "sourceUrl": null,
+          "type": "loan_update",
+          "league": "Bundesliga",
+          "tier": 2,
+          "recent": true
+        },
         {
           "date": "Jun 30, 2026",
           "headline": "Faye loan at Lorient expired; returned to Bayer Leverkusen after season",

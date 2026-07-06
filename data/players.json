@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 2, 2026",
-    "sweepNumber": 69,
+    "lastSweep": "Jul 6, 2026",
+    "sweepNumber": 70,
     "playerCount": 21
   },
   "players": [
@@ -460,6 +460,16 @@
       ],
       "confusionRisk": "Mamadou Traoré (b.1994, Dalian Yingbo)",
       "rumors": [
+        {
+          "date": "Apr 16, 2026",
+          "club": "Randers FC",
+          "detail": "Club director Søren Pedersen confirms 16yo will train with academy for trial period",
+          "source": "Campo.dk",
+          "sourceUrl": "https://campo.dk/2026/04/16/bekraefter-randers-fc-faar-spaendende-spiller-til-proevetraening/",
+          "tier": 2,
+          "status": "confirmed",
+          "recent": true
+        },
         {
           "date": "Apr 16, 2026",
           "club": "Randers FC",
@@ -986,6 +996,16 @@
       "altSpellings": [],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "May 11, 2026",
+          "club": "AGF Aarhus",
+          "detail": "WON Danish Superliga 2025/26 title (first since 1986). AGF qualify for UEFA CL.",
+          "source": "Nile Post / AllAfrica",
+          "sourceUrl": "https://allafrica.com/stories/202605110936.html",
+          "tier": 1,
+          "status": "official",
+          "recent": true
+        },
         {
           "date": "May 11, 2026",
           "club": "AGF Aarhus",

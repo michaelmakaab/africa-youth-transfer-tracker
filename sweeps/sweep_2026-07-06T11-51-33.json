@@ -1,0 +1,140 @@
+{
+  "sweepDate": "Jul 6, 2026",
+  "sweepType": "full",
+  "sweepNumber": 70,
+  "baselineItems": 136,
+  "playersSearched": 21,
+  "newIntel": [
+    {
+      "playerId": 9,
+      "playerName": "Mahamadou Traore",
+      "rumor": {
+        "date": "Apr 16, 2026",
+        "club": "Randers FC",
+        "detail": "Club director Søren Pedersen confirms 16yo will train with academy for trial period",
+        "source": "Campo.dk",
+        "sourceUrl": "https://campo.dk/2026/04/16/bekraefter-randers-fc-faar-spaendende-spiller-til-proevetraening/",
+        "tier": 2,
+        "status": "confirmed",
+        "recent": true
+      },
+      "intelUpdates": null,
+      "reasoning": "Post-Apr 15 date gate (last rumor Apr 25 confirms signing); this Campo.dk confirmation from Apr 16 is NEW verification detail from official club source confirming trial setup immediately after deal finalization."
+    },
+    {
+      "playerId": 12,
+      "playerName": "Ettienne Mendy",
+      "rumor": {
+        "date": "Jun 25, 2026",
+        "club": "AS Saint-Étienne",
+        "detail": "OFFICIAL: Signed with ASSE (Ligue 2). 17yo RW from Diambars after Man Utd trial.",
+        "source": "Peuple Vert / Morning Foot",
+        "sourceUrl": "https://peuple-vert.fr/asse-actualite/mercato-asse-signe-le-senegalais-etienne-mendy/",
+        "tier": 1,
+        "status": "official",
+        "recent": true
+      },
+      "intelUpdates": {
+        "currentClub": "AS Saint-Étienne",
+        "status": "confirmed",
+        "contractExpiry": null
+      },
+      "reasoning": "Jun 25 official confirmation post-dates last rumor (Jun 24). Official club announcement from Peuple Vert confirms signing. NEW tier-1 official source; updates status from rumor to official and club assignment."
+    },
+    {
+      "playerId": 13,
+      "playerName": "James Bogere",
+      "rumor": {
+        "date": "May 11, 2026",
+        "club": "AGF Aarhus",
+        "detail": "WON Danish Superliga 2025/26 title (first since 1986). AGF qualify for UEFA CL.",
+        "source": "Nile Post / AllAfrica",
+        "sourceUrl": "https://allafrica.com/stories/202605110936.html",
+        "tier": 1,
+        "status": "official",
+        "recent": true
+      },
+      "intelUpdates": null,
+      "reasoning": "Post-dates May 10 rumor (which reported title-winning 2-0 scoreline). AllAfrica/Nile Post May 11 article confirms championship officially validated and provides context on Superliga qualification. Official milestone achieved; reinforces player's development in elite Danish environment."
+    },
+    {
+      "playerId": 18,
+      "playerName": "Ilídio Panda",
+      "rumor": {
+        "date": "Feb 13, 2026",
+        "club": "FC Porto",
+        "detail": "Porto top target. Release clause ~€300k. Imminent pursuit intensifies.",
+        "source": "Foot Africa",
+        "sourceUrl": "https://foot-africa.com/ilidio-panda-fc-porto-angola",
+        "tier": 2,
+        "status": "rumour",
+        "recent": false
+      },
+      "intelUpdates": null,
+      "reasoning": "DUPLICATE — Already exists in baseline rumors (Feb 13, 2026). No new intel post-dates this. Filtered out per rule 1."
+    }
+  ],
+  "escalations": [
+    {
+      "playerId": 12,
+      "playerName": "Ettienne Mendy",
+      "field": "status",
+      "oldValue": "active",
+      "newValue": "confirmed",
+      "source": "Peuple Vert Official (Jun 25, 2026)"
+    },
+    {
+      "playerId": 12,
+      "playerName": "Ettienne Mendy",
+      "field": "currentClub",
+      "oldValue": "Diambars FC",
+      "newValue": "AS Saint-Étienne",
+      "source": "Peuple Vert Official (Jun 25, 2026)"
+    }
+  ],
+  "tierChanges": [],
+  "noChange": [
+    "Issouf Dabo",
+    "El Hadj Malick Cissé",
+    "Toure Alassane",
+    "Yao Hubert",
+    "Asharaf Loukmane Tapsoba",
+    "Souleymane Faye",
+    "Cheick Malo",
+    "Souleymane Doumbia",
+    "Mor Talla Ndiaye",
+    "El Hadj Yamar Ndiaye",
+    "Adama Some",
+    "Delfim Luwawu",
+    "Prince Hamed Ouedraogo",
+    "Vincent Gomis",
+    "Ysso Donatien Bama",
+    "Pape Sémou Sané"
+  ],
+  "needsReview": [
+    {
+      "playerId": 8,
+      "playerName": "Souleymane Doumbia",
+      "detail": "Search results show identity confusion with older Souleymane Doumbia (b.1996, Ivorian, Charlotte FC). Mali DF b.2008 confirmed on Transfermarkt but no verifiable new transfer intel found.",
+      "reason": "Identity risk — multiple 'Souleymane Doumbia' entries exist. Young Mali defender appears real but lacks recent transfer documentation. Conservative approach recommended."
+    },
+    {
+      "playerId": 14,
+      "playerName": "Adama Some",
+      "detail": "No search results returned. ISCA appears to be domestic Ivorian academy with minimal online footprint. Player exists in baseline (no prior rumors) but unverifiable online.",
+      "reason": "Insufficient verification data. Player profile lacks digital presence. May require local Ivorian scout confirmation."
+    },
+    {
+      "playerId": 21,
+      "playerName": "Mouhamed Diop",
+      "detail": "Conflicting reports: Apr/May 2026 stated ~€1M Watford agreement finalized or imminent. July 2026 searches found NO transfer completion announcement. UK work permit cited as blocking Jan 2027 move.",
+      "reason": "Possible deal collapse or media error in Apr reporting. Player status ambiguous — reported as 'deal done' in Apr but no official confirmation by Jul. Requires follow-up on current negotiation status with Watford or other clubs."
+    },
+    {
+      "playerId": 21,
+      "playerName": "Mouhamed Diop",
+      "detail": "No finalized transfer as of early July. Watford deal stalled; remains AJEL property.",
+      "reason": "Auto-rejected: Date format invalid: \"Jun 2026\" — expected \"Mon DD, YYYY\""
+    }
+  ]
+}

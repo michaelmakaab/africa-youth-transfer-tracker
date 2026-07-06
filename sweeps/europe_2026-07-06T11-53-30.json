@@ -1,0 +1,52 @@
+{
+  "sweepDate": "Jul 6, 2026",
+  "sweepType": "europe",
+  "sweepNumber": 64,
+  "playersSearched": 5,
+  "newNews": [
+    {
+      "playerId": 102,
+      "playerName": "Ousmane Diao",
+      "newsItem": {
+        "date": "Jul 3, 2026",
+        "headline": "Ousmane Diao linked with summer move to Turkish giants Galatasaray",
+        "source": "Transfer Market",
+        "sourceUrl": null,
+        "type": "transfer_link",
+        "league": "Danish Superliga",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "Latest transfer news dated Jul 3, 2026 showing new Galatasaray interest. Not in existing news items which end at May 25, 2026 with PL race updates."
+    },
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "newsItem": {
+        "date": "Jul 3, 2026",
+        "headline": "Abdoulaye Faye loan at FC Lorient expires; returned to Bayer Leverkusen",
+        "source": "Transfermarkt",
+        "sourceUrl": null,
+        "type": "loan_update",
+        "league": "Bundesliga",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "Official confirmation dated Jul 3, 2026 of loan completion. Existing news shows Jun 30 expiration but Jul 3 is formal confirmation with context about his season performance and return to Germany."
+    }
+  ],
+  "statusChanges": [
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "oldStatus": "loan",
+      "newStatus": "regular_starter",
+      "source": "Transfermarkt / Bayer Leverkusen Official"
+    }
+  ],
+  "noChange": [
+    "Ousmane Diomande",
+    "Rayann Capo Chichi",
+    "Shandre Campbell"
+  ]
+}
