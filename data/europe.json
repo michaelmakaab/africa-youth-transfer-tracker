@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 6, 2026",
-    "sweepNumber": 64,
+    "lastSweep": "Jul 8, 2026",
+    "sweepNumber": 65,
     "playerCount": 5
   },
   "players": [
@@ -24,6 +24,16 @@
       ],
       "confusionRisk": null,
       "news": [
+        {
+          "date": "Jul 5, 2026",
+          "headline": "Sporting 'breathes easy' — refusing to negotiate, confident no offer near the EUR80M clause will come. Diomande back in pre-season Jul 1 after Ivory Coast's WC R32 exit vs Norway (unused sub in the knockout; only 90 min all tournament). Milan interest persists (two-CB plan, Tuttosport/Schira) but NO bid lodged; Chelsea/Leeds/Palace quiet.",
+          "source": "A Bola / Leonino / SempreMilan",
+          "sourceUrl": "https://www.abola.pt/noticias/sporting-respira-de-alivio-e-segura-mundialistas-2026070418052840287",
+          "type": "transfer_link",
+          "league": "Liga Portugal",
+          "tier": 2,
+          "recent": true
+        },
         {
           "date": "Jun 30, 2026",
           "headline": "AC Milan emerge as new suitor for Diomande; €80M release clause",
@@ -526,6 +536,16 @@
       "confusionRisk": null,
       "news": [
         {
+          "date": "Jul 4, 2026",
+          "headline": "Galatasaray link firms up in Turkish press: FCM demanding >=EUR12M ('EUR12M would get the deal done' — NTVSpor); fits TFF foreign-player rule. Interest only, no formal bid; Leipzig still tracking. Unverified tier-4 claim of a EUR10M Sevilla offer.",
+          "source": "NTVSpor / Fotomac / Tipsbladet",
+          "sourceUrl": "https://www.ntvspor.net/futbol/galatasarayda-ousmane-diao-surprizi-12-milyon-euroya-is-biter-425511",
+          "type": "transfer_link",
+          "league": "Danish Superliga",
+          "tier": 3,
+          "recent": true
+        },
+        {
           "date": "Jul 3, 2026",
           "headline": "Ousmane Diao linked with summer move to Turkish giants Galatasaray",
           "source": "Transfer Market",
@@ -892,6 +912,16 @@
       "confusionRisk": null,
       "news": [
         {
+          "date": "Jul 8, 2026",
+          "headline": "No senior debut, loan or transfer news — remained on FCM U19 spring roster (#20). Identity re-verified via FCM official announcement: Ivorian, signed from FC San Pedro on a FIVE-year deal (club statement; Tipsbladet's '3 years' appears wrong), 3 Ivory Coast U20 caps; club styles him 'Chichi Capo'.",
+          "source": "fcm.dk Official / Tipsbladet",
+          "sourceUrl": "https://www.fcm.dk/nyheder/fc-midtjylland-henter-talentfuld-stopper-fra-elfenbenskysten/",
+          "type": "status",
+          "league": "Danish Superliga",
+          "tier": 1,
+          "recent": true
+        },
+        {
           "date": "Feb 25, 2026",
           "headline": "Capo Chichi substitute appearance for FC Midtjylland U19 vs AGF",
           "source": "KSDH.dk",
@@ -959,6 +989,16 @@
       ],
       "confusionRisk": "Abdoulaye Faye (b.1978, retired Senegalese CB — different player)",
       "news": [
+        {
+          "date": "Jul 2026",
+          "headline": "Listed among defenders in Leverkusen's 2026/27 squad (kicker/Bundesliga.com) — currently in ten Hag's pre-season group. Lorient officially confirmed the end-of-loan departure (Jul 3). Loan-again vs stay unresolved; no new suitor reported.",
+          "source": "kicker / Wiwsport",
+          "sourceUrl": "https://www.kicker.de/bayer-04-leverkusen/kader",
+          "type": "status",
+          "league": "Bundesliga",
+          "tier": 2,
+          "recent": true
+        },
         {
           "date": "Jul 3, 2026",
           "headline": "Abdoulaye Faye loan at FC Lorient expires; returned to Bayer Leverkusen",
@@ -1345,6 +1385,16 @@
       ],
       "confusionRisk": null,
       "news": [
+        {
+          "date": "Jul 4, 2026",
+          "headline": "Started new coach Ivan Leko's first XI in Brugge's opening pre-season friendly vs KV Kortrijk — still at the club, no loan/transfer executed. KickOff previews him facing Mofokeng in the Belgian Super Cup final this month. Contract entering final year (Jun 2027): sale/extension/loan decision likely this window; NAC Breda thread gone quiet.",
+          "source": "VoetbalPrimeur / KickOff",
+          "sourceUrl": "https://www.voetbalprimeur.be/nieuws/2108355/de-eerste-xi-van-club-brugge-in-de-voorbereiding-op-het-nieuwe-seizoen.html",
+          "type": "appearance",
+          "league": "Belgian Pro League",
+          "tier": 3,
+          "recent": true
+        },
         {
           "date": "May 26, 2026",
           "headline": "Club Brugge win 2025/26 Belgian Pro League title; Campbell celebrates third career trophy",

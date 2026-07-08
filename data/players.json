@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 6, 2026",
-    "sweepNumber": 70,
+    "lastSweep": "Jul 8, 2026",
+    "sweepNumber": 71,
     "playerCount": 21
   },
   "players": [
@@ -20,6 +20,16 @@
       ],
       "confusionRisk": "Issouf Dayo (b.1992, Stade Malien)",
       "rumors": [
+        {
+          "date": "Jul 2026",
+          "club": "FC Bayern World Squad",
+          "detail": "Travelled with the World Squad to its South Korea tour (Jeju + Seoul, 3 matches, 2 wins, under coach Roy Makaay) per Bayern's official tour review; 23 players from 15 countries. Still Pathway/World Squad level — no academy or pro-contract upgrade yet. Individual minutes unconfirmed.",
+          "source": "FC Bayern Official / Africa Top Sports",
+          "sourceUrl": "https://fcbayern.com/en/news/2026/07/world-squad-review",
+          "tier": 1,
+          "status": "confirmed",
+          "recent": true
+        },
         {
           "date": "Jun 17, 2026",
           "club": "Bayern Munich",
@@ -302,6 +312,16 @@
       "confusionRisk": "Souleymane Faye (b.2003, Sporting CP)",
       "rumors": [
         {
+          "date": "Jun 3, 2026",
+          "club": "Senegal U17",
+          "detail": "Finished as Senegal's joint top scorer at the U17 AFCON (2G/2A, tied with Ibrahima Dione) but was left out of the official tournament Best XI. No post-title Barca/European movement yet; Porto trial interest (Mar 2026) and Barca partnership angle both stand.",
+          "source": "Wiwsport / AfricaFoot",
+          "sourceUrl": "https://wiwsport.com/2026/06/03/can-u17-assane-sarr-lamine-mbengue-thierno-sow-et-mouhamed-wagne-dans-le-onze-type/",
+          "tier": 3,
+          "status": "confirmed",
+          "recent": true
+        },
+        {
           "date": "Jun 2, 2026",
           "club": "Senegal U17",
           "detail": "WON 2026 U17 AFCON — Senegal beat Tanzania on penalties (1-1) in the Rabat final. Faye ('Commissaire') a key playmaker: his free-kick led to the equaliser and he scored in the winning shootout; also assisted the semi-final equaliser vs hosts Morocco.",
@@ -345,13 +365,23 @@
       "position": "DF",
       "birthYear": 2008,
       "currentClub": "Derby Academy",
-      "status": "no_rumours",
+      "status": "active",
       "sweepTier": "C",
       "altSpellings": [
         "Soulaymane Doumbia"
       ],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "Jul 7, 2026",
+          "club": "Le Havre AC",
+          "detail": "Trial at Le Havre completed successfully — AfricaFoot exclusive says he WILL sign his first pro contract with HAC, chosen over Monaco, Villarreal and Slavia Prague. No official club announcement yet (nothing on hac.football as of Jul 8).",
+          "source": "AfricaFoot (exclusive)",
+          "sourceUrl": "https://africafoot.com/souleymane-doumbia-va-rejoindre-le-havre-ac/",
+          "tier": 3,
+          "status": "advanced",
+          "recent": true
+        },
         {
           "date": "May 2, 2026",
           "club": "Le Havre AC",
@@ -460,6 +490,16 @@
       ],
       "confusionRisk": "Mamadou Traoré (b.1994, Dalian Yingbo)",
       "rumors": [
+        {
+          "date": "Jul 8, 2026",
+          "club": "Randers FC (stalled?)",
+          "detail": "NOT listed among Randers FC's 2026/27 arrivals on Transfermarkt as of Jul 8, nearly 3 months after the April trial; no Danish confirmation beyond 'devrait signer'. Deal unconfirmed and possibly stalled — monitor.",
+          "source": "Transfermarkt (absence of registration)",
+          "sourceUrl": "https://www.transfermarkt.us/randers-fc/transfers/verein/5724",
+          "tier": 1,
+          "status": "rumour",
+          "recent": true
+        },
         {
           "date": "Apr 16, 2026",
           "club": "Randers FC",
@@ -645,6 +685,16 @@
       ],
       "confusionRisk": "Multiple Ndiaye players in Senegalese football",
       "rumors": [
+        {
+          "date": "Jun 26, 2026",
+          "club": "Liverpool FC",
+          "detail": "Expected to feature prominently in pre-season and the US tour (senior CBs return late post-World Cup) — 'has all the tools to stake a claim for minutes' (David Lynch). Named among academy youngsters new head coach Andoni Iraola could turn to; coaching change resets his first-team pathway.",
+          "source": "David Lynch / Liverpool.com",
+          "sourceUrl": "https://www.davidlynchlfc.co.uk/p/the-liverpool-youngsters-set-for-20d",
+          "tier": 2,
+          "status": "confirmed",
+          "recent": true
+        },
         {
           "date": "Apr 24, 2026",
           "club": "Liverpool FC",
@@ -997,6 +1047,16 @@
       "confusionRisk": null,
       "rumors": [
         {
+          "date": "May 23, 2026",
+          "club": "Uganda Cranes (senior)",
+          "detail": "First SENIOR Uganda call-up — named in Paul Put's 28-man squad for June friendlies vs Tanzania & Madagascar in Marrakech, included 'to gain experience' ahead of AFCON 2027 co-hosting. Minutes in the friendlies unconfirmed.",
+          "source": "FUFA Official / Kawowo",
+          "sourceUrl": "https://fufa.co.ug/uganda-cranes-28-man-squad-for-international-friendlies-in-morocco/",
+          "tier": 1,
+          "status": "confirmed",
+          "recent": true
+        },
+        {
           "date": "May 11, 2026",
           "club": "AGF Aarhus",
           "detail": "WON Danish Superliga 2025/26 title (first since 1986). AGF qualify for UEFA CL.",
@@ -1233,11 +1293,22 @@
       "position": "MF",
       "birthYear": 2009,
       "currentClub": "ISCA",
-      "status": "no_rumours",
+      "status": "active",
       "sweepTier": "C",
       "altSpellings": [],
-      "confusionRisk": null,
-      "rumors": []
+      "confusionRisk": "Previously misfiled as Burkinabe — Transfermarkt confirms Ivorian (Ivory Coast U17, 8 caps). DOB uncertain: Jan 22 vs Mar 16, 2009.",
+      "rumors": [
+        {
+          "date": "May 30, 2026",
+          "club": "Ivory Coast U17",
+          "detail": "Nationality corrected to IVORIAN (Transfermarkt: Cote d'Ivoire U17, 8 caps; ISCA Abidjan, contract to Jun 2028, agent AMS Consulting). Played the 2026 U17 AFCON in Morocco — beat Cameroon 2-0, drew Uganda, eliminated 1-4 by Egypt in the QF. No European transfer rumours.",
+          "source": "Transfermarkt / ami-sportif / CAF",
+          "sourceUrl": "https://www.transfermarkt.us/some-adama/profil/spieler/1315429",
+          "tier": 2,
+          "status": "confirmed",
+          "recent": true
+        }
+      ]
     },
     {
       "id": 15,
@@ -1294,6 +1365,16 @@
       "altSpellings": [],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "Jul 8, 2026",
+          "club": "Petro de Luanda (staying, for now)",
+          "detail": "Porto move NOT consummated — Transfermarkt still lists him at Petro (turned 18 on Jul 6); no official signing by Porto or anyone. Petro retained the Girabola title and Panda appears set for their pre-season (friendly vs Valencia Jul 18 per BeSoccer).",
+          "source": "Transfermarkt / BeSoccer",
+          "sourceUrl": "https://www.transfermarkt.us/ilidio/profil/spieler/1479312",
+          "tier": 1,
+          "status": "confirmed",
+          "recent": true
+        },
         {
           "date": "Feb 13, 2026",
           "club": "FC Porto",
@@ -1382,6 +1463,16 @@
       "altSpellings": [],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "Jun 25, 2026",
+          "club": "AJEL de Rufisque",
+          "detail": "No deal closed — still registered at AJEL (contract to 2028). Finished 2nd top scorer in Senegal Ligue 1 (10 goals); Transfermarkt value DOUBLED EUR250k -> EUR500k (Jun 25). Key context: Brexit rules bar a UK (Watford) arrival until he turns 18 in Jan 2027, so no summer registration expected even if agreed.",
+          "source": "Transfermarkt / allAfrica (APS) / Sport Witness",
+          "sourceUrl": "https://www.transfermarkt.fr/mouhamed-diop/profil/spieler/1496497",
+          "tier": 1,
+          "status": "confirmed",
+          "recent": true
+        },
         {
           "date": "Apr 10, 2026",
           "club": "Watford (advanced) / Marseille",
