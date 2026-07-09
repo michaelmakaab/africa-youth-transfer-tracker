@@ -1,0 +1,67 @@
+{
+  "sweepDate": "Jul 9, 2026",
+  "sweepType": "europe",
+  "sweepNumber": 66,
+  "playersSearched": 5,
+  "newNews": [
+    {
+      "playerId": 102,
+      "playerName": "Ousmane Diao",
+      "newsItem": {
+        "date": "Jul 4, 2026",
+        "headline": "Galatasaray firm interest in Diao; Midtjylland demands €12M minimum",
+        "source": "NTVSpor",
+        "sourceUrl": "https://www.ntvspor.net",
+        "type": "transfer_link",
+        "league": "Danish Superliga",
+        "tier": 3,
+        "recent": true
+      },
+      "reasoning": "New July 4 transfer development: Galatasaray's firm interest in Diao with €12M valuation threshold—not previously reported in existing news which only mentions Jul 3-4 general Galatasaray link. This confirms €12M demand + TFF compliance detail."
+    },
+    {
+      "playerId": 102,
+      "playerName": "Ousmane Diao",
+      "newsItem": {
+        "date": "Jul 3, 2026",
+        "headline": "RB Leipzig tracking Diao as alternative to Galatasaray pursuit",
+        "source": "Fotomac",
+        "sourceUrl": "https://www.fotomac.com.tr",
+        "type": "transfer_link",
+        "league": "Danish Superliga",
+        "tier": 3,
+        "recent": true
+      },
+      "reasoning": "New July 3 detail: RB Leipzig's active interest complicating Galatasaray's pursuit—existing Jul 4 news only mentions Galatasaray and vague Leipzig tracking; this clarifies Leipzig as active alternative suitor."
+    },
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "newsItem": {
+        "date": "Jul 3, 2026",
+        "headline": "Faye loan at FC Lorient expires; officially returned to Bayer Leverkusen",
+        "source": "Transfermarkt",
+        "sourceUrl": "https://www.transfermarkt.com",
+        "type": "loan_update",
+        "league": "Bundesliga",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "Formal loan expiration confirmation (Jul 3, 2026) with return to Leverkusen—existing Jun 30 news only noted loan expiry; Jul 3 source confirms official departure from Lorient and reintegration into Leverkusen squad for pre-season."
+    }
+  ],
+  "statusChanges": [
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "oldStatus": "loan",
+      "newStatus": "regular_starter",
+      "source": "Transfermarkt / kicker / Bundesliga.com (Jul 2026)"
+    }
+  ],
+  "noChange": [
+    "Ousmane Diomande",
+    "Rayann Capo Chichi",
+    "Shandre Campbell"
+  ]
+}

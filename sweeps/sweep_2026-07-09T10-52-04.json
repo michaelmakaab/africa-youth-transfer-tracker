@@ -1,0 +1,50 @@
+{
+  "sweepDate": "Jul 9, 2026",
+  "sweepType": "full",
+  "sweepNumber": 72,
+  "baselineItems": 147,
+  "playersSearched": 21,
+  "newIntel": [
+    {
+      "playerId": 8,
+      "playerName": "Souleymane Doumbia",
+      "rumor": {
+        "date": "Jul 7, 2026",
+        "club": "Le Havre AC",
+        "detail": "Trial completed successfully — WILL sign first pro contract with HAC",
+        "source": "AfricaFoot",
+        "sourceUrl": "https://africafoot.com/souleymane-doumbia-va-rejoindre-le-havre-ac/",
+        "tier": 3,
+        "status": "advanced",
+        "recent": true
+      },
+      "intelUpdates": null,
+      "reasoning": "Original Jul 7 exclusive report is NEW vs. latest rumor dated May 2, 2026. Dates the trial completion (post-Apr 18) and confirms contract signing is imminent. Article date Jul 7 (not today's Jul 9) per rule 5."
+    }
+  ],
+  "escalations": [],
+  "tierChanges": [],
+  "noChange": [
+    "Issouf Dabo",
+    "El Hadj Malick Cissé",
+    "Toure Alassane",
+    "Yao Hubert",
+    "Asharaf Loukmane Tapsoba",
+    "Souleymane Faye",
+    "Cheick Malo",
+    "Mahamadou Traore",
+    "Mor Talla Ndiaye",
+    "El Hadj Yamar Ndiaye",
+    "Ettienne Mendy",
+    "James Bogere",
+    "Adama Some",
+    "Delfim Luwawu",
+    "Prince Hamed Ouedraogo",
+    "Vincent Gomis",
+    "Ilídio Panda",
+    "Ysso Donatien Bama",
+    "Pape Sémou Sané",
+    "Mouhamed Diop"
+  ],
+  "needsReview": []
+}
