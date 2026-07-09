@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 8, 2026",
-    "sweepNumber": 71,
+    "lastSweep": "Jul 9, 2026",
+    "sweepNumber": 72,
     "playerCount": 21
   },
   "players": [
@@ -372,6 +372,16 @@
       ],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "Jul 7, 2026",
+          "club": "Le Havre AC",
+          "detail": "Trial completed successfully — WILL sign first pro contract with HAC",
+          "source": "AfricaFoot",
+          "sourceUrl": "https://africafoot.com/souleymane-doumbia-va-rejoindre-le-havre-ac/",
+          "tier": 3,
+          "status": "advanced",
+          "recent": true
+        },
         {
           "date": "Jul 7, 2026",
           "club": "Le Havre AC",
