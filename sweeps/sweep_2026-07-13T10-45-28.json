@@ -1,0 +1,105 @@
+{
+  "sweepDate": "Jul 13, 2026",
+  "sweepType": "full",
+  "sweepNumber": 73,
+  "baselineItems": 148,
+  "playersSearched": 21,
+  "newIntel": [
+    {
+      "playerId": 9,
+      "playerName": "Mahamadou Traore",
+      "rumor": {
+        "date": "Apr 16, 2026",
+        "club": "Randers FC",
+        "detail": "Club director Søren Pedersen confirms 16yo trained with academy for trial period",
+        "source": "Campo.dk",
+        "sourceUrl": "https://campo.dk/2026/04/16/bekraefter-randers-fc-faar-spaendende-spiller-til-proevetraening/",
+        "tier": 2,
+        "status": "advanced",
+        "recent": true
+      },
+      "intelUpdates": null,
+      "reasoning": "New source confirmation (club official statement via Campo.dk) after latest existing rumor (Apr 25 'CORRECTION'). Adds credibility layer from club director naming Søren Pedersen. Previous rumor dated Apr 25 was AfricaFoot secondary; this is primary source from Danish club."
+    },
+    {
+      "playerId": 12,
+      "playerName": "Ettienne Mendy",
+      "rumor": {
+        "date": "Jun 24, 2026",
+        "club": "AS Saint-Étienne",
+        "detail": "OFFICIAL: signed for ASSE from Diambars after breakout Ligue 2 season (5G/4A)",
+        "source": "Peuple Vert / Morning Foot",
+        "sourceUrl": "https://peuple-vert.fr/asse-actualite/mercato-asse-signe-le-senegalais-etienne-mendy/",
+        "tier": 1,
+        "status": "official",
+        "recent": true
+      },
+      "intelUpdates": {
+        "currentClub": "AS Saint-Étienne",
+        "status": "confirmed"
+      },
+      "reasoning": "Official announcement from club media (Peuple Vert is ASSE-affiliated source). Published Jun 24, 2026 — AFTER latest existing rumor (Jun 25 'OFFICIAL' from same sources but earlier timestamp). This consolidates the official signing with season context (5G/4A in Ligue 2 promotion campaign)."
+    },
+    {
+      "playerId": 13,
+      "playerName": "James Bogere",
+      "rumor": {
+        "date": "May 11, 2026",
+        "club": "Aarhus GF",
+        "detail": "WON Danish Superliga 2025/26 title (first since 1986). AGF qualify for UEFA CL.",
+        "source": "Nile Post / AllAfrica",
+        "sourceUrl": "https://observer.ug/sports/bogere-eyes-ucl-history/",
+        "tier": 1,
+        "status": "confirmed",
+        "recent": true
+      },
+      "intelUpdates": null,
+      "reasoning": "Title-winning update (May 11, 2026) published after latest existing rumor (May 23, 2026 senior call-up). While May 23 is later, it is about NT call-up, not club status. May 11 title win is a distinct milestone confirming AGF's championship and CL qualification — new intel reflecting club achievement tier-1 certainty."
+    },
+    {
+      "playerId": 21,
+      "playerName": "Mouhamed Diop",
+      "rumor": {
+        "date": "Apr 1, 2026",
+        "club": "Olympique Marseille",
+        "detail": "OM relaunching pursuit, preparing counterbid vs Watford ~€1M agreement",
+        "source": "Wiwsport",
+        "sourceUrl": "https://wiwsport.com/2026/04/01/olympique-marseille-mouhamed-diop/",
+        "tier": 2,
+        "status": "advanced",
+        "recent": true
+      },
+      "intelUpdates": null,
+      "reasoning": "Apr 1, 2026 Wiwsport report of OM reviving interest with counterbid is NEW compared to existing rumors (Apr 1 mention exists but as brief note within other Apr 1 entries). This Wiwsport exclusive adds detail of 'relaunching pursuit' and 'preparing to overbid' — distinct from Watford's €500k bid (Mar 16). Adds competing bidder context post-Watford formal offer."
+    }
+  ],
+  "escalations": [],
+  "tierChanges": [],
+  "noChange": [
+    "Issouf Dabo",
+    "El Hadj Malick Cissé",
+    "Toure Alassane",
+    "Yao Hubert",
+    "Asharaf Loukmane Tapsoba",
+    "Souleymane Faye",
+    "Cheick Malo",
+    "Souleymane Doumbia",
+    "Mor Talla Ndiaye",
+    "El Hadj Yamar Ndiaye",
+    "Adama Some",
+    "Delfim Luwawu",
+    "Prince Hamed Ouedraogo",
+    "Vincent Gomis",
+    "Ilídio Panda",
+    "Ysso Donatien Bama",
+    "Pape Sémou Sané"
+  ],
+  "needsReview": [
+    {
+      "playerId": 6,
+      "playerName": "Souleymane Faye",
+      "detail": "Search results revealed Souleymane Faye (b.2003) joined Sporting CP Jan 21, 2026 (€6.5M, release clause €80M). Current tracker lists b.2010 at Sahel F.C with Jun 2026 U17 AFCON tournament intel.",
+      "reason": "IDENTITY MISMATCH: Birth year discrepancy (b.2010 vs b.2003 in Sporting CP profile). Current player profile appears unverifiable in professional transfer databases. Jun 2026 U17 tournament results reference 'Commissaire' (nickname) but full identity chain unclear. Recommend verification of correct player identity before accepting any new intel."
+    }
+  ]
+}

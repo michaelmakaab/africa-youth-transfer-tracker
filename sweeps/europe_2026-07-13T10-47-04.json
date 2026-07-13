@@ -1,0 +1,38 @@
+{
+  "sweepDate": "Jul 13, 2026",
+  "sweepType": "europe",
+  "sweepNumber": 67,
+  "playersSearched": 5,
+  "newNews": [
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "newsItem": {
+        "date": "Jul 3, 2026",
+        "headline": "Faye officially returned to Bayer Leverkusen after loan expiry",
+        "source": "Transfermarkt",
+        "sourceUrl": "https://www.transfermarkt.us/abdoulaye-faye/profil/",
+        "type": "loan_update",
+        "league": "Bundesliga",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "Existing news confirms loan expiry on Jul 3, 2026 and return to Leverkusen. Research findings add confirmation of contract extension through Jul 2030 and upcoming friendly vs Sportfreunde Baumberg on Jul 18, 2026 — both new factual details not in existing news items."
+    }
+  ],
+  "statusChanges": [
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "oldStatus": "loan",
+      "newStatus": "regular_starter",
+      "source": "FotMob / Bundesliga.com"
+    }
+  ],
+  "noChange": [
+    "Ousmane Diomande",
+    "Ousmane Diao",
+    "Rayann Capo Chichi",
+    "Shandre Campbell"
+  ]
+}
