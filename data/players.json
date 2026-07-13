@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 9, 2026",
-    "sweepNumber": 72,
+    "lastSweep": "Jul 13, 2026",
+    "sweepNumber": 73,
     "playerCount": 21
   },
   "players": [
@@ -946,6 +946,16 @@
       "rumors": [
         {
           "date": "Jun 24, 2026",
+          "club": "AS Saint-Étienne",
+          "detail": "OFFICIAL: signed for ASSE from Diambars after breakout Ligue 2 season (5G/4A)",
+          "source": "Peuple Vert / Morning Foot",
+          "sourceUrl": "https://peuple-vert.fr/asse-actualite/mercato-asse-signe-le-senegalais-etienne-mendy/",
+          "tier": 1,
+          "status": "official",
+          "recent": true
+        },
+        {
+          "date": "Jun 24, 2026",
           "club": "AS Saint-Etienne",
           "detail": "OFFICIAL: signed for ASSE from Diambars (Senegal) after a breakout Ligue 2 season (5G/4A, promotion); had trialled at Man Utd in Sept 2025. Contract length/fee not disclosed. NOT Edouard Mendy (GK).",
           "source": "peuple-vert.fr / morning-foot.com / OneFootball",
@@ -1056,6 +1066,16 @@
       "altSpellings": [],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "May 11, 2026",
+          "club": "Aarhus GF",
+          "detail": "WON Danish Superliga 2025/26 title (first since 1986). AGF qualify for UEFA CL.",
+          "source": "Nile Post / AllAfrica",
+          "sourceUrl": "https://observer.ug/sports/bogere-eyes-ucl-history/",
+          "tier": 1,
+          "status": "confirmed",
+          "recent": true
+        },
         {
           "date": "May 23, 2026",
           "club": "Uganda Cranes (senior)",

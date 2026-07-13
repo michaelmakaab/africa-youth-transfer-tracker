@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 9, 2026",
-    "sweepNumber": 66,
+    "lastSweep": "Jul 13, 2026",
+    "sweepNumber": 67,
     "playerCount": 5
   },
   "players": [
@@ -1009,6 +1009,16 @@
       ],
       "confusionRisk": "Abdoulaye Faye (b.1978, retired Senegalese CB — different player)",
       "news": [
+        {
+          "date": "Jul 3, 2026",
+          "headline": "Faye officially returned to Bayer Leverkusen after loan expiry",
+          "source": "Transfermarkt",
+          "sourceUrl": "https://www.transfermarkt.us/abdoulaye-faye/profil/",
+          "type": "loan_update",
+          "league": "Bundesliga",
+          "tier": 2,
+          "recent": true
+        },
         {
           "date": "Jul 3, 2026",
           "headline": "Faye loan at FC Lorient expires; officially returned to Bayer Leverkusen",
