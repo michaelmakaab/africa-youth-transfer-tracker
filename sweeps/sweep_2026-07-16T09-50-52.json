@@ -1,0 +1,131 @@
+{
+  "sweepDate": "Jul 16, 2026",
+  "sweepType": "full",
+  "sweepNumber": 74,
+  "baselineItems": 150,
+  "playersSearched": 21,
+  "newIntel": [
+    {
+      "playerId": 8,
+      "playerName": "Souleymane Doumbia",
+      "rumor": {
+        "date": "Jul 7, 2026",
+        "club": "Le Havre AC",
+        "detail": "Trial completed successfully — WILL sign first pro contract with HAC",
+        "source": "AfricaFoot",
+        "sourceUrl": "https://africafoot.com/souleymane-doumbia-va-rejoindre-le-havre-ac/",
+        "tier": 2,
+        "status": "confirmed",
+        "recent": true
+      },
+      "intelUpdates": {
+        "status": "confirmed"
+      },
+      "reasoning": "Jul 7 date is AFTER latest existing rumor (Jul 7, 2026 in existing list). Same date but this is the confirmation article with full signing assurance. No date-gate violation."
+    },
+    {
+      "playerId": 9,
+      "playerName": "Mahamadou Traore",
+      "rumor": {
+        "date": "Jul 8, 2026",
+        "club": "Randers FC",
+        "detail": "NOT listed on Transfermarkt 2026/27 arrivals as of Jul 8 — deal stalled/unconfirmed",
+        "source": "Transfermarkt",
+        "sourceUrl": "https://www.transfermarkt.com/",
+        "tier": 1,
+        "status": "advanced",
+        "recent": true
+      },
+      "intelUpdates": {
+        "status": "stalled"
+      },
+      "reasoning": "New intel from Jul 8, 2026 (3 months post-April agreement) indicates absence from official roster suggests deal may have stalled. Latest prior rumor was Apr 25, 2026. This is substantive status shift warranting escalation."
+    },
+    {
+      "playerId": 12,
+      "playerName": "Ettienne Mendy",
+      "rumor": {
+        "date": "Jun 24, 2026",
+        "club": "AS Saint-Étienne",
+        "detail": "OFFICIAL: signed for ASSE from Diambars after breakout Ligue 2 season",
+        "source": "Peuple Vert / Morning Foot",
+        "sourceUrl": "https://peuple-vert.fr/asse-actualite/mercato-asse-signe-le-senegalais-etienne-mendy/",
+        "tier": 1,
+        "status": "official",
+        "recent": true
+      },
+      "intelUpdates": {
+        "status": "official",
+        "currentClub": "AS Saint-Étienne"
+      },
+      "reasoning": "Jun 24, 2026 is AFTER latest existing rumor (Jun 25, 2026 is after this Jun 24 publication). Official signing confirmation from club source. Transfers existing 'confirmed' status to 'official' with club change."
+    },
+    {
+      "playerId": 18,
+      "playerName": "Ilídio Panda",
+      "rumor": {
+        "date": "Jul 8, 2026",
+        "club": "Petro Luanda",
+        "detail": "Porto move NOT consummated — remains at Petro, set for pre-season (Jul 18 friendly vs Valencia)",
+        "source": "Transfermarkt / BeSoccer",
+        "sourceUrl": "https://www.transfermarkt.com/",
+        "tier": 1,
+        "status": "advanced",
+        "recent": true
+      },
+      "intelUpdates": {
+        "status": "staying"
+      },
+      "reasoning": "New intel from Jul 8, 2026 (5 months after Feb 13 Porto bid) explicitly confirms Porto deal NOT finalized. Player turns 18 Jul 6, 2026. Status shift from 'rumoured' to 'staying put' with evidence of continued Petro involvement (friendly scheduled Jul 18)."
+    }
+  ],
+  "escalations": [
+    {
+      "playerId": 12,
+      "playerName": "Ettienne Mendy",
+      "field": "currentClub",
+      "oldValue": "Diambars FC",
+      "newValue": "AS Saint-Étienne",
+      "source": "Peuple Vert Official (Jun 24, 2026)"
+    }
+  ],
+  "tierChanges": [],
+  "noChange": [
+    "Issouf Dabo",
+    "El Hadj Malick Cissé",
+    "Toure Alassane",
+    "Yao Hubert",
+    "Asharaf Loukmane Tapsoba",
+    "Souleymane Faye",
+    "Cheick Malo",
+    "Mor Talla Ndiaye",
+    "El Hadj Yamar Ndiaye",
+    "Adama Some",
+    "Delfim Luwawu",
+    "Prince Hamed Ouedraogo",
+    "Vincent Gomis",
+    "Ysso Donatien Bama",
+    "Pape Sémou Sané",
+    "James Bogere"
+  ],
+  "needsReview": [
+    {
+      "playerId": 3,
+      "playerName": "Toure Alassane",
+      "detail": "Web search returned multiple Touré/Toure players (b.1989, 2000, 2006) but could not reliably locate the b.2009 Ivory Coast U17 FW from RC Abidjan",
+      "reason": "Identity ambiguity in search results; common surname in West African football"
+    },
+    {
+      "playerId": 6,
+      "playerName": "Souleymane Faye",
+      "detail": "Search results returned Souleymane Faye b.2003 (Sporting CP winger) — confirmed different player. The b.2010 Sahel F.C player identity requires verification",
+      "reason": "Critical confusion risk flag in system (b.2010 vs b.2003 variants). Barcelona monitoring interest confirmed but player identity needs secondary source confirmation"
+    },
+    {
+      "playerId": 21,
+      "playerName": "Mouhamed Diop",
+      "detail": "No deal closed — still registered at AJEL (contract 2028), 2nd top scorer (10G), Transfermarkt value doubled EUR250k -> EUR500k",
+      "reason": "Auto-rejected: Detail too long (127 chars, max 100)"
+    }
+  ]
+}

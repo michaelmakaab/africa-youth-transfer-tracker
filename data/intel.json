@@ -86,7 +86,7 @@
     "seasonStats": "U17 AFCON 2025 — scored in semi-final vs Burkina Faso (header, 74th min, 2-0 win). Mali reached final. Also starred at U17 World Cup in Qatar",
     "clubStanding": "Players Dreams — rising Malian academy. Frankfurt move pending visa resolution",
     "notes": "Versatile midfielder known for above-average football intelligence. Frankfurt deal agreed (~3yr) but visa delays persist — still in Africa (playing U17 AFCON confirms this). Villarreal, Monaco, Randers also interested.",
-    "status": "advanced",
+    "status": "stalled",
     "currentClub": "Randers FC (expected)"
   },
   "10": {
@@ -178,7 +178,8 @@
     "previousClub": "Petro Luanda (Angola)",
     "seasonStats": "—",
     "clubStanding": "Petro Luanda — one of Angola's biggest clubs",
-    "notes": "Forward on watchlist. Playing at a top-tier Angolan club — good platform for visibility."
+    "notes": "Forward on watchlist. Playing at a top-tier Angolan club — good platform for visibility.",
+    "status": "staying"
   },
   "19": {
     "height": "—",
