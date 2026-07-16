@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 13, 2026",
-    "sweepNumber": 67,
+    "lastSweep": "Jul 16, 2026",
+    "sweepNumber": 68,
     "playerCount": 5
   },
   "players": [
@@ -24,6 +24,16 @@
       ],
       "confusionRisk": null,
       "news": [
+        {
+          "date": "Apr 26, 2026",
+          "headline": "Diomande 90 mins in 1-1 draw vs AVS; 7.7 FotMob rating",
+          "source": "FotMob / Sofascore",
+          "sourceUrl": null,
+          "type": "appearance",
+          "league": "Liga Portugal",
+          "tier": 2,
+          "recent": true
+        },
         {
           "date": "Jul 5, 2026",
           "headline": "Sporting 'breathes easy' — refusing to negotiate, confident no offer near the EUR80M clause will come. Diomande back in pre-season Jul 1 after Ivory Coast's WC R32 exit vs Norway (unused sub in the knockout; only 90 min all tournament). Milan interest persists (two-CB plan, Tuttosport/Schira) but NO bid lodged; Chelsea/Leeds/Palace quiet.",
@@ -536,6 +546,16 @@
       "confusionRisk": null,
       "news": [
         {
+          "date": "May 17, 2026",
+          "headline": "Diao 86 mins in 2-3 loss vs Brøndby; 6.0 FotMob rating",
+          "source": "FotMob / Sofascore",
+          "sourceUrl": null,
+          "type": "appearance",
+          "league": "Danish Superliga",
+          "tier": 2,
+          "recent": true
+        },
+        {
           "date": "Jul 3, 2026",
           "headline": "RB Leipzig tracking Diao as alternative to Galatasaray pursuit",
           "source": "Fotomac",
@@ -1011,6 +1031,16 @@
       "news": [
         {
           "date": "Jul 3, 2026",
+          "headline": "Faye loan at Lorient expires; reintegrated into Leverkusen squad",
+          "source": "Wiwsport / Bundesliga.com",
+          "sourceUrl": null,
+          "type": "loan_update",
+          "league": "Bundesliga",
+          "tier": 2,
+          "recent": true
+        },
+        {
+          "date": "Jul 3, 2026",
           "headline": "Faye officially returned to Bayer Leverkusen after loan expiry",
           "source": "Transfermarkt",
           "sourceUrl": "https://www.transfermarkt.us/abdoulaye-faye/profil/",
@@ -1425,6 +1455,16 @@
       ],
       "confusionRisk": null,
       "news": [
+        {
+          "date": "Jul 9, 2026",
+          "headline": "Campbell's ex-coach Hayen linked with Burnley managerial appointment",
+          "source": "KickOff",
+          "sourceUrl": null,
+          "type": "media",
+          "league": "Belgian Pro League",
+          "tier": 3,
+          "recent": true
+        },
         {
           "date": "Jul 4, 2026",
           "headline": "Started new coach Ivan Leko's first XI in Brugge's opening pre-season friendly vs KV Kortrijk — still at the club, no loan/transfer executed. KickOff previews him facing Mofokeng in the Belgian Super Cup final this month. Contract entering final year (Jun 2027): sale/extension/loan decision likely this window; NAC Breda thread gone quiet.",

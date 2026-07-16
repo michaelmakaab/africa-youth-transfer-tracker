@@ -1,0 +1,80 @@
+{
+  "sweepDate": "Jul 16, 2026",
+  "sweepType": "europe",
+  "sweepNumber": 68,
+  "playersSearched": 5,
+  "newNews": [
+    {
+      "playerId": 101,
+      "playerName": "Ousmane Diomande",
+      "newsItem": {
+        "date": "Apr 26, 2026",
+        "headline": "Diomande 90 mins in 1-1 draw vs AVS; 7.7 FotMob rating",
+        "source": "FotMob / Sofascore",
+        "sourceUrl": null,
+        "type": "appearance",
+        "league": "Liga Portugal",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "New match appearance not previously listed in news archive. Apr 26 draw vs AVS with specific rating and performance data."
+    },
+    {
+      "playerId": 102,
+      "playerName": "Ousmane Diao",
+      "newsItem": {
+        "date": "May 17, 2026",
+        "headline": "Diao 86 mins in 2-3 loss vs Brøndby; 6.0 FotMob rating",
+        "source": "FotMob / Sofascore",
+        "sourceUrl": null,
+        "type": "appearance",
+        "league": "Danish Superliga",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "Final match of 2025/26 season on May 17 not previously documented in existing news archive. Specific performance data from FotMob."
+    },
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "newsItem": {
+        "date": "Jul 3, 2026",
+        "headline": "Faye loan at Lorient expires; reintegrated into Leverkusen squad",
+        "source": "Wiwsport / Bundesliga.com",
+        "sourceUrl": null,
+        "type": "loan_update",
+        "league": "Bundesliga",
+        "tier": 2,
+        "recent": true
+      },
+      "reasoning": "New reporting of Faye's formal reintegration into Leverkusen squad for 2026/27 with ambition to convince coach Carles Martínez and establish himself."
+    },
+    {
+      "playerId": 105,
+      "playerName": "Shandre Campbell",
+      "newsItem": {
+        "date": "Jul 9, 2026",
+        "headline": "Campbell's ex-coach Hayen linked with Burnley managerial appointment",
+        "source": "KickOff",
+        "sourceUrl": null,
+        "type": "media",
+        "league": "Belgian Pro League",
+        "tier": 3,
+        "recent": true
+      },
+      "reasoning": "New media item reporting Burnley interest in Club Brugge's Ivan Hayen (Campbell's former coach). Not previously listed in existing news."
+    }
+  ],
+  "statusChanges": [
+    {
+      "playerId": 104,
+      "playerName": "Abdoulaye Faye",
+      "oldStatus": "loan",
+      "newStatus": "regular_starter",
+      "source": "Wiwsport / Bundesliga.com (Jul 3, 2026)"
+    }
+  ],
+  "noChange": [
+    "Rayann Capo Chichi"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSweep": "Jul 13, 2026",
-    "sweepNumber": 73,
+    "lastSweep": "Jul 16, 2026",
+    "sweepNumber": 74,
     "playerCount": 21
   },
   "players": [
@@ -500,6 +500,16 @@
       ],
       "confusionRisk": "Mamadou Traoré (b.1994, Dalian Yingbo)",
       "rumors": [
+        {
+          "date": "Jul 8, 2026",
+          "club": "Randers FC",
+          "detail": "NOT listed on Transfermarkt 2026/27 arrivals as of Jul 8 — deal stalled/unconfirmed",
+          "source": "Transfermarkt",
+          "sourceUrl": "https://www.transfermarkt.com/",
+          "tier": 1,
+          "status": "advanced",
+          "recent": true
+        },
         {
           "date": "Jul 8, 2026",
           "club": "Randers FC (stalled?)",
@@ -1395,6 +1405,16 @@
       "altSpellings": [],
       "confusionRisk": null,
       "rumors": [
+        {
+          "date": "Jul 8, 2026",
+          "club": "Petro Luanda",
+          "detail": "Porto move NOT consummated — remains at Petro, set for pre-season (Jul 18 friendly vs Valencia)",
+          "source": "Transfermarkt / BeSoccer",
+          "sourceUrl": "https://www.transfermarkt.com/",
+          "tier": 1,
+          "status": "advanced",
+          "recent": true
+        },
         {
           "date": "Jul 8, 2026",
           "club": "Petro de Luanda (staying, for now)",
